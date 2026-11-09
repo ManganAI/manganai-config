@@ -1,0 +1,11 @@
+{
+  "campaignType": "christmas",
+  "deadline": "2027-01-01T00:00:00Z",
+  "monthlyPrice": "$3.99",
+  "annualOldPrice": "$14.99",
+  "annualPrice": "$8.99",
+  "lifetimeOldPrice": "$24.99",
+  "lifetimePrice": "$12.99",
+  "couponCode": "MANGANAI15",
+  "active": true
+}
