@@ -6,6 +6,11 @@
   "annualPrice": "$8.99",
   "lifetimeOldPrice": "$24.99",
   "lifetimePrice": "$12.99",
-  "couponCode": "MANGANAI15",
+  "polarOrganizationId": "611ded30-20f8-4784-b6ae-ffb730d9a04f",
+  "checkoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
+  "monthlyCheckoutUrl": "https://buy.polar.sh/polar_cl_O97WjOrL2BipPuVVS1xzULg2w2MH0XxoLLFAd3FaHsu",
+  "yearlyCheckoutUrl": "https://buy.polar.sh/polar_cl_lVfnCkzrsPHXaC7ULboWfbnNel2nEeITbuuDP09eZY9",
+  "lifetimeCheckoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
+  "refundMailto": "mailto:manganaiapp@gmail.com?subject=Manganai%2024h%20100%25%20Refund%20Request",
   "active": true
 }
