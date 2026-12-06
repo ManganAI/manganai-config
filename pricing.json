@@ -12,5 +12,14 @@
   "yearlyCheckoutUrl": "https://buy.polar.sh/polar_cl_lVfnCkzrsPHXaC7ULboWfbnNel2nEeITbuuDP09eZY9",
   "lifetimeCheckoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
   "refundMailto": "mailto:manganaiapp@gmail.com?subject=Manganai%2024h%20100%25%20Refund%20Request",
-  "active": true
+  "active": true,
+  "apkVersion": "v2.0.4",
+  "apkVersionCode": 210,
+  "apkSize": "52.75 MB",
+  "apkSha256": "a8cfab4e3b921c6967de16240fe43b3c301b0eba29c47274ca811d4bd44389b6",
+  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
+  "apkReleaseNotes": {
+    "tr": "• Daha hızlı yerel ve web çevirisi\n• Uygulama içi güvenli otomatik güncelleme (SHA-256 + imza doğrulamalı)\n• Temizlenmiş okuma/çeviri motor isimleri ve yasal metinler",
+    "en": "• Faster local & web manga translation\n• Built-in secure auto-updater (SHA-256 + signature verified)\n• Unified reading/translation mode names & updated legal text"
+  }
 }
