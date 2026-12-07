@@ -16,7 +16,7 @@
   "apkVersion": "v2.0.4",
   "apkVersionCode": 210,
   "apkSize": "52.75 MB",
- "apkSha256": "1a43d1c0a144096d66373421e2d00bd490a62d9b3696d5dc252f2d9a93530588",
+  "apkSha256": "7b0dc1a8443c07512ee9f324abb81c9d44d1317b811c0a3a128f4273b6dd0263",
   "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
   "apkReleaseNotes": {
     "tr": "• Daha hızlı yerel ve web çevirisi\n• Uygulama içi güvenli otomatik güncelleme (SHA-256 + imza doğrulamalı)\n• Temizlenmiş okuma/çeviri motor isimleri ve yasal metinler",
