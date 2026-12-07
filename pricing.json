@@ -13,11 +13,13 @@
   "lifetimeCheckoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
   "refundMailto": "mailto:manganaiapp@gmail.com?subject=Manganai%2024h%20100%25%20Refund%20Request",
   "active": true,
-   "apkVersion": "v2.0.5",
+
+  "apkVersion": "v2.0.5",
   "apkVersionCode": 211,
-  "apkSize": "52.75 MB",
-  "apkSha256": "e1b407f492bfa0d064f42d5c0cee1285f78b4bf489ee4b473be86a14617e104b",
-  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
+  "apkSize": "52.77 MB",
+  "apkSha256": "67b80551d3464f4328acee3d676f58bdb7144ef9e21db0651df7ddf9f19c8ef1",
+  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk"
+
   "apkReleaseNotes": {
     "tr": "• Bilibili Manga ve tuval korumalı siteler için yeni güvenli okuma uyumluluğu\n• Naver, Webtoon, Pixiv, Toomics ve AC.QQ mobil okuyucu iyileştirmeleri\n• Hızlı Siteler'e MangaDex kısayolu eklendi\n• Web Okuyucu uyarı dili ve güncelleme penceresi düzeltmeleri",
     "en": "• Improved compatibility with Bilibili Manga and canvas-protected manga readers\n• Mobile reader & image fetch fixes for Naver, Webtoon, Pixiv, Toomics, and AC.QQ\n• Added MangaDex shortcut to Quick Sites\n• Fixed Web Reader status localization and update prompt"
