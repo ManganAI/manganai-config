@@ -13,14 +13,13 @@
   "lifetimeCheckoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
   "refundMailto": "mailto:manganaiapp@gmail.com?subject=Manganai%2024h%20100%25%20Refund%20Request",
   "active": true,
-
-   "apkVersion": "v2.1.0",
+  "apkVersion": "v2.1.0",
   "apkVersionCode": 212,
   "apkSize": "52.78 MB",
   "apkSha256": "aa3ce969f887ff5c0b7aaa3689c51807bc5c0dcd4756f2d0b9f5800507173ac2",
-  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk"
+  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
   "apkReleaseNotes": {
-    "tr": "• Bilibili Manga ve tuval korumalı siteler için yeni güvenli okuma uyumluluğu\n• Naver, Webtoon, Pixiv, Toomics ve AC.QQ mobil okuyucu iyileştirmeleri\n• Hızlı Siteler'e MangaDex kısayolu eklendi\n• Web Okuyucu uyarı dili ve güncelleme penceresi düzeltmeleri",
-    "en": "• Improved compatibility with Bilibili Manga and canvas-protected manga readers\n• Mobile reader & image fetch fixes for Naver, Webtoon, Pixiv, Toomics, and AC.QQ\n• Added MangaDex shortcut to Quick Sites\n• Fixed Web Reader status localization and update prompt"
+    "tr": "• Yeni ücretsiz kota: İlk gün 10 bölüm, sonra her gün 3 bölüm + günde 1 yerel dosya ve canlı 00:00 geri sayımı\n• Otomatik çeviride ana sayfa / seri detay sayfası kalkanı\n• Bilibili Manga ve sanal canvas okuyucularda erken durma koruması & daha hızlı çok kademeli sayfa taraması\n• 32 dilde lisans/güncelleme çevirisi, tablet & yatay ekran uyumluluğu ve belirgin Polar.sh cihaz yönetim tuşu",
+    "en": "• Upgraded free quota: 10 chapters on day 1, then 3 daily chapters + 1 daily local file with live 00:00 reset countdown\n• Home & series overview shield for Auto-Translate\n• Bilibili Manga & virtual canvas blank-frame deferral and multi-stage page-turn detection\n• Full 32-language localization, tablet/landscape layout polish, and prominent Polar.sh device portal button"
   }
 }
