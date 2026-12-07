@@ -13,13 +13,13 @@
   "lifetimeCheckoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
   "refundMailto": "mailto:manganaiapp@gmail.com?subject=Manganai%2024h%20100%25%20Refund%20Request",
   "active": true,
-  "apkVersion": "v2.0.4",
-  "apkVersionCode": 210,
+   "apkVersion": "v2.0.5",
+  "apkVersionCode": 211,
   "apkSize": "52.75 MB",
-  "apkSha256": "7b0dc1a8443c07512ee9f324abb81c9d44d1317b811c0a3a128f4273b6dd0263",
+  "apkSha256": "c0499406c3b850da521a8a2ab5e9a556da09990942f0fb9ac891f795d281ce68",
   "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
   "apkReleaseNotes": {
-    "tr": "• Daha hızlı yerel ve web çevirisi\n• Uygulama içi güvenli otomatik güncelleme (SHA-256 + imza doğrulamalı)\n• Temizlenmiş okuma/çeviri motor isimleri ve yasal metinler",
-    "en": "• Faster local & web manga translation\n• Built-in secure auto-updater (SHA-256 + signature verified)\n• Unified reading/translation mode names & updated legal text"
+    "tr": "• Bilibili Manga ve tuval korumalı siteler için yeni güvenli okuma uyumluluğu\n• Naver, Webtoon, Pixiv, Toomics ve AC.QQ mobil okuyucu iyileştirmeleri\n• Hızlı Siteler'e MangaDex kısayolu eklendi\n• Web Okuyucu uyarı dili ve güncelleme penceresi düzeltmeleri",
+    "en": "• Improved compatibility with Bilibili Manga and canvas-protected manga readers\n• Mobile reader & image fetch fixes for Naver, Webtoon, Pixiv, Toomics, and AC.QQ\n• Added MangaDex shortcut to Quick Sites\n• Fixed Web Reader status localization and update prompt"
   }
 }
