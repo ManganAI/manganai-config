@@ -13,13 +13,13 @@
   "lifetimeCheckoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
   "refundMailto": "mailto:manganaiapp@gmail.com?subject=Manganai%2024h%20100%25%20Refund%20Request",
   "active": true,
-  "apkVersion": "v2.1.0",
-  "apkVersionCode": 212,
-  "apkSize": "52.78 MB",
-  "apkSha256": "aa3ce969f887ff5c0b7aaa3689c51807bc5c0dcd4756f2d0b9f5800507173ac2",
+  "apkVersion": "v2.1.1",
+  "apkVersionCode": 213,
+  "apkSize": "52.82 MB",
+  "apkSha256": "b601a56c952cff66881ab82a8fbeba9379ffe76c4f616f4655c57e237129e63f",
   "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
   "apkReleaseNotes": {
-    "tr": "• Yeni ücretsiz kota: İlk gün 10 bölüm, sonra her gün 3 bölüm + günde 1 yerel dosya ve canlı 00:00 geri sayımı\n• Otomatik çeviride ana sayfa / seri detay sayfası kalkanı\n• Bilibili Manga ve sanal canvas okuyucularda erken durma koruması & daha hızlı çok kademeli sayfa taraması\n• 32 dilde lisans/güncelleme çevirisi, tablet & yatay ekran uyumluluğu ve belirgin Polar.sh cihaz yönetim tuşu",
-    "en": "• Upgraded free quota: 10 chapters on day 1, then 3 daily chapters + 1 daily local file with live 00:00 reset countdown\n• Home & series overview shield for Auto-Translate\n• Bilibili Manga & virtual canvas blank-frame deferral and multi-stage page-turn detection\n• Full 32-language localization, tablet/landscape layout polish, and prominent Polar.sh device portal button"
-  }
+    "tr": "• Benekli ve sisli panellerde siyah yazı algılama, OCR rakam/harf onarımı ve daha doğal çeviri kalitesi\n• Web Okuyucu'da 2 aşamalı paralel hızlandırma, küçük resim filtresi ve sayfa tekrar sayma döngüsü düzeltmesi\n• Tam ekranda hızlı Bölge Çeviri + Çeviriyi Gizle kapsülü, M tuşuna uzun basarak gizle/göster ve sadeleştirilmiş alt menü\n• Çeviri sürerken Bölge Çeviri koruması ve güncel Gemini/OpenAI model seçimi düzeltmeleri",
+    "en": "• Improved dark-ink detection on speckled/foggy panels, OCR digit/case repair, and cleaner natural translations\n• Much faster Web Reader with 2-stage pipelining, thumbnail filtering, and fixed page recount loop\n• Added Fullscreen quick Region Translate + Hide Translations capsule, M-orb long-press toggle, and cleaner bottom menu\n• Protected concurrent Region Translate during active chapter translation and updated Gemini/OpenAI model presets",
+}
 }
