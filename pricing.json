@@ -17,7 +17,7 @@
   "apkVersionCode": 214,
   "apkSize": "53.02 MB",
   "apkSha256": "6aaf7a823abb747c2c7bad267c2f463fe59a899bfe11447eaf8789b868e35773",
-  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk"
+  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
 
   "apkReleaseNotes": {
     "tr": "• Benekli ve sisli panellerde siyah yazı algılama, OCR rakam/harf onarımı ve daha doğal çeviri kalitesi\n• Web Okuyucu'da 2 aşamalı paralel hızlandırma, küçük resim filtresi ve sayfa tekrar sayma döngüsü düzeltmesi\n• Tam ekranda hızlı Bölge Çeviri + Çeviriyi Gizle kapsülü, M tuşuna uzun basarak gizle/göster ve sadeleştirilmiş alt menü\n• Çeviri sürerken Bölge Çeviri koruması ve güncel Gemini/OpenAI model seçimi düzeltmeleri",
