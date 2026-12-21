@@ -13,14 +13,13 @@
   "lifetimeCheckoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
   "refundMailto": "mailto:manganaiapp@gmail.com?subject=Manganai%2024h%20100%25%20Refund%20Request",
   "active": true,
-  "apkVersion": "v2.1.2",
-  "apkVersionCode": 214,
-  "apkSize": "53.02 MB",
-  "apkSha256": "6aaf7a823abb747c2c7bad267c2f463fe59a899bfe11447eaf8789b868e35773",
+  "apkVersion": "v2.1.3",
+  "apkVersionCode": 215,
+  "apkSize": "53.06 MB",
+  "apkSha256": "32f307917c93890f85042d3985eb587ede0c714d2b8a1efde31263af1b2eb9b0",
   "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
-
   "apkReleaseNotes": {
-    "tr": "• Benekli ve sisli panellerde siyah yazı algılama, OCR rakam/harf onarımı ve daha doğal çeviri kalitesi\n• Web Okuyucu'da 2 aşamalı paralel hızlandırma, küçük resim filtresi ve sayfa tekrar sayma döngüsü düzeltmesi\n• Tam ekranda hızlı Bölge Çeviri + Çeviriyi Gizle kapsülü, M tuşuna uzun basarak gizle/göster ve sadeleştirilmiş alt menü\n• Çeviri sürerken Bölge Çeviri koruması ve güncel Gemini/OpenAI model seçimi düzeltmeleri",
-    "en": "• Improved dark-ink detection on speckled/foggy panels, OCR digit/case repair, and cleaner natural translations\n• Much faster Web Reader with 2-stage pipelining, thumbnail filtering, and fixed page recount loop\n• Added Fullscreen quick Region Translate + Hide Translations capsule, M-orb long-press toggle, and cleaner bottom menu\n• Protected concurrent Region Translate during active chapter translation and updated Gemini/OpenAI model presets"
+    "tr": "• Japonca/CJK balonlarda piksel düzeyinde furigana temizleme, geniş çok sütunlu balon ve dikey kapak yazısı algılama iyileştirmeleri\n• Yerel ve Web Okuyucu'da kaydırırken önceki/sonraki sayfaların kaybolmasını önleyen akıllı bellek penceresi ve anında geri çizim\n• Web Okuyucu için dahili Pop-up & yönlendirme koruma kalkanı, daha kararlı çevrimiçi çeviri şelalesi ve net kutu kontrastı\n• Hız, bellek optimizasyonu ve canlı çeviri motoru teşhis göstergesi",
+    "en": "• Pixel-level Japanese furigana stripping, wide multi-column bubble rescue, and orientation-separated vertical cover text detection\n• Improved Local & Web Reader scroll memory window with instant remount so previous and next translated pages never disappear\n• Built-in Web Reader pop-up & redirect shield, hardened online translation waterfall, and crisp box-mode text contrast\n• Performance, memory optimization, and live translation backend diagnostics"
   }
 }
