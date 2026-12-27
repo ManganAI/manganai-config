@@ -13,10 +13,13 @@
   "lifetimeCheckoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
   "refundMailto": "mailto:manganaiapp@gmail.com?subject=Manganai%2024h%20100%25%20Refund%20Request",
   "active": true,
- "apkVersion": "v2.1.4",
+  "apkVersion": "v2.1.4",
   "apkVersionCode": 216,
   "apkSize": "53.11 MB",
   "apkSha256": "cf6d0f3f0d6eec2a53027077e52cf6cfec09427fa3f598b077eefb010517057d",
-  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk"
-}
+  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
+  "apkReleaseNotes": {
+    "tr": "• Yavaş ve kesintili bağlantılarda akıllı sunucu geçişi, çevrimdışı kurtarma ve 7 ek dilde donanım hızlandırmalı OCR\n• CBZ, CBR, EPUB, PDF ve klasör açmada bozuk sayfa koruması; daha hızlı ve güvenli PDF/CBZ/PNG dışa aktarma ve Kütüphane kaydı\n• Yerel Okuyucu'da parmakla yakınlaştırma, Web Okuyucu'da anlık font/ayar güncelleme, ses tuşuyla sayfa çevirme ve 120Hz akıcı otomatik kaydırma\n• Çapraz bileşen çakışmaları ve donup kalabilen kilit durumlarına karşı kapsamlı kararlılık ve güvenlik sertleştirmesi",
+    "en": "• Faster, stall-free translation on slow or unstable networks with smart mirror switching, offline rescue, and hardware OCR for 7 more languages\n• Hardened CBZ, CBR, EPUB, PDF & folder loading with corrupt-page skipping, reliable library saves, and safer PDF/CBZ/PNG export\n• Added Pinch-to-Zoom in Local Reader, live font/style sync in Web Reader, volume-key paging, and smooth 120Hz auto-scroll\n• Resolved cross-component conflicts and eliminated stuck-state dead-ends across exports, region translate, and background tasks"
+  }
 }
