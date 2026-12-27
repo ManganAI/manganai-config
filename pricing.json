@@ -13,13 +13,10 @@
   "lifetimeCheckoutUrl": "https://buy.polar.sh/polar_cl_XRH6Tu7uYJ7Jvf17MYcreX4OMHttPtFEbgne3284TD3",
   "refundMailto": "mailto:manganaiapp@gmail.com?subject=Manganai%2024h%20100%25%20Refund%20Request",
   "active": true,
-  "apkVersion": "v2.1.3",
-  "apkVersionCode": 215,
-  "apkSize": "53.06 MB",
-  "apkSha256": "32f307917c93890f85042d3985eb587ede0c714d2b8a1efde31263af1b2eb9b0",
-  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk",
-  "apkReleaseNotes": {
-    "tr": "• Japonca/CJK balonlarda piksel düzeyinde furigana temizleme, geniş çok sütunlu balon ve dikey kapak yazısı algılama iyileştirmeleri\n• Yerel ve Web Okuyucu'da kaydırırken önceki/sonraki sayfaların kaybolmasını önleyen akıllı bellek penceresi ve anında geri çizim\n• Web Okuyucu için dahili Pop-up & yönlendirme koruma kalkanı, daha kararlı çevrimiçi çeviri şelalesi ve net kutu kontrastı\n• Hız, bellek optimizasyonu ve canlı çeviri motoru teşhis göstergesi",
-    "en": "• Pixel-level Japanese furigana stripping, wide multi-column bubble rescue, and orientation-separated vertical cover text detection\n• Improved Local & Web Reader scroll memory window with instant remount so previous and next translated pages never disappear\n• Built-in Web Reader pop-up & redirect shield, hardened online translation waterfall, and crisp box-mode text contrast\n• Performance, memory optimization, and live translation backend diagnostics"
-  }
+ "apkVersion": "v2.1.4",
+  "apkVersionCode": 216,
+  "apkSize": "53.11 MB",
+  "apkSha256": "cf6d0f3f0d6eec2a53027077e52cf6cfec09427fa3f598b077eefb010517057d",
+  "apkDownloadUrl": "https://github.com/ManganAI/manganai-android/releases/latest/download/manganai-direct.apk"
+}
 }
